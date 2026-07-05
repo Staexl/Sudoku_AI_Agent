@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+ENV/
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+*.7z
+
+# Environment
+.env
